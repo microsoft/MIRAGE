@@ -1,0 +1,3 @@
+[submodule "projects/RIFT"]
+	path = projects/RIFT
+	url = https://github.com/microsoft/RIFT.git
