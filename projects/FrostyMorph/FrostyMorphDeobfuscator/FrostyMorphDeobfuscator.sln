@@ -1,0 +1,32 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35303.130
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FrostyMorphDeobfuscator", "FrostyMorphDeobfuscator\FrostyMorphDeobfuscator.csproj", "{7DB56AA0-471A-4CC9-A88C-A86B05E59210}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{F55E6DB3-4C42-4728-85DA-11C6175CB4FC}"
+	ProjectSection(SolutionItems) = preProject
+		README.md = README.md
+		LICENSE = LICENSE
+		THIRD_PARTY_NOTICES.md = THIRD_PARTY_NOTICES.md
+		frostymorph.example.conf = frostymorph.example.conf
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7DB56AA0-471A-4CC9-A88C-A86B05E59210}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7DB56AA0-471A-4CC9-A88C-A86B05E59210}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7DB56AA0-471A-4CC9-A88C-A86B05E59210}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7DB56AA0-471A-4CC9-A88C-A86B05E59210}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C2C7717F-B034-4529-8601-4A84FA41EA60}
+	EndGlobalSection
+EndGlobal
